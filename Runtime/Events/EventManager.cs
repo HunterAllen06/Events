@@ -19,7 +19,7 @@ namespace HunterAllen.Events
         {
             if (_events.TryGetValue(e, out var current))
             {
-                _events[e] = Delegate.Combine(a, current);
+                _events[e] = Delegate.Combine(current, a);
                 return;
             }
 
@@ -35,7 +35,7 @@ namespace HunterAllen.Events
         {
             if (_events.TryGetValue(e, out var current))
             {
-                _events[e] = Delegate.Combine(a, current);
+                _events[e] = Delegate.Combine(current, a);
                 return;
             }
 
@@ -128,7 +128,7 @@ namespace HunterAllen.Events
 
             if (_events.TryGetValue(type, out var current))
             {
-                _events[type] = Delegate.Combine(a, current);
+                _events[type] = Delegate.Combine(current, a);
                 return;
             }
 
@@ -146,7 +146,7 @@ namespace HunterAllen.Events
 
             if (_events.TryGetValue(type, out var current))
             {
-                _events[type] = Delegate.Combine(a, current);
+                _events[type] = Delegate.Combine(current, a);
                 return;
             }
 
@@ -165,7 +165,7 @@ namespace HunterAllen.Events
 
             if (_events.TryGetValue(type, out var current))
             {
-                _events[type] = Delegate.Combine(a, current);
+                _events[type] = Delegate.Combine(current, a);
                 return;
             }
 
@@ -184,7 +184,7 @@ namespace HunterAllen.Events
 
             if (_events.TryGetValue(type, out var current))
             {
-                _events[type] = Delegate.Combine(a, current);
+                _events[type] = Delegate.Combine(current, a);
                 return;
             }
 
@@ -362,7 +362,7 @@ namespace HunterAllen.Events
         {
             if (_events.TryGetValue(s, out var current))
             {
-                _events[s] = Delegate.Combine(a, current);
+                _events[s] = Delegate.Combine(current, a);
                 return;
             }
 
@@ -377,7 +377,7 @@ namespace HunterAllen.Events
         {
             if (_events.TryGetValue(s, out var current))
             {
-                _events[s] = Delegate.Combine(a, current);
+                _events[s] = Delegate.Combine(current, a);
                 return;
             }
 
