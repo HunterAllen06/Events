@@ -8,6 +8,11 @@ namespace HunterAllen.Events
     {
         static Dictionary<object, Delegate> _events = new();
 
+        public static void Cleanup()
+        {
+            _events.Clear();
+        }
+
         #region Object Events
         // ============================================================================== Binding ==============================================================================
         /// <summary>
